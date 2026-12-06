@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-06T02:21:30Z",
+  "updatedAt": "2026-12-06T14:37:03Z",
   "games": {
     "lotto": {
       "lastDrawNo": 7440,
@@ -39,10 +39,10 @@
       "recentFrom": 3765
     },
     "kaskada": {
-      "lastDrawNo": 9578,
-      "lastDate": "2026-12-05",
-      "count": 8951,
-      "recentFrom": 9479
+      "lastDrawNo": 9579,
+      "lastDate": "2026-12-06",
+      "count": 8952,
+      "recentFrom": 9480
     }
   }
 }
