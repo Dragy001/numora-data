@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-21T13:25:20Z",
+  "updatedAt": "2026-12-22T02:41:17Z",
   "games": {
     "lotto": {
       "lastDrawNo": 7446,
@@ -15,10 +15,10 @@
       "recentFrom": 7347
     },
     "mini-lotto": {
-      "lastDrawNo": 7539,
-      "lastDate": "2026-12-20",
-      "count": 6734,
-      "recentFrom": 7440
+      "lastDrawNo": 7540,
+      "lastDate": "2026-12-21",
+      "count": 6735,
+      "recentFrom": 7441
     },
     "eurojackpot": {
       "lastDrawNo": 1017,
@@ -27,22 +27,22 @@
       "recentFrom": 918
     },
     "ekstra-pensja": {
-      "lastDrawNo": 3879,
-      "lastDate": "2026-12-20",
-      "count": 3879,
-      "recentFrom": 3780
+      "lastDrawNo": 3880,
+      "lastDate": "2026-12-21",
+      "count": 3880,
+      "recentFrom": 3781
     },
     "ekstra-premia": {
-      "lastDrawNo": 3879,
-      "lastDate": "2026-12-20",
-      "count": 2750,
-      "recentFrom": 3780
+      "lastDrawNo": 3880,
+      "lastDate": "2026-12-21",
+      "count": 2751,
+      "recentFrom": 3781
     },
     "kaskada": {
-      "lastDrawNo": 9609,
+      "lastDrawNo": 9610,
       "lastDate": "2026-12-21",
-      "count": 8982,
-      "recentFrom": 9510
+      "count": 8983,
+      "recentFrom": 9511
     }
   }
 }
